@@ -1,0 +1,40 @@
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/daucobonhi/Ui-Redz-V2/refs/heads/main/UiREDzV2.lua")))()
+
+       local Window = MakeWindow({
+         Hub = {
+         Title = "Quyển vip 2025",
+         Animation = "FB hà thế quyển"
+         },
+        Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+        Notifications = true,
+        CorrectKey = "Running the Script...",
+       Incorrectkey = "The key is incorrect",
+       CopyKeyLink = "Copied to Clipboard"
+      }
+    }
+  })
+
+       MinimizeButton({
+       Image = "https://scontent.fhan15-2.fna.fbcdn.net/v/t39.30808-6/558995704_122249824514214738_7398142721186091025_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeFsa9d811RIEmjdVgXsi_8KbZ2kgvf_cAttnaSC9_9wC-JHR17fnNxRKJG0CcPmPsjOXbNCHx6yQWdy1HJ9xb_o&_nc_ohc=IP3WQwvNWi4Q7kNvwEfrISF&_nc_oc=Adlv8131MLM1khUhnc6GHLiaF7YcI5PIX-G4AVWeE4ej25B8PXwK_JLwQGqonVQO01vGk_M29Bden-I1mc8kk15I&_nc_zt=23&_nc_ht=scontent.fhan15-2.fna&_nc_gid=mhfPLCCZ5PqH4avix9pJ_g&oh=00_Afff8ignBGHPRND28xJhS-JMoI3qWamcS4S9WX6XccVaQw&oe=68E84FA3",
+       Size = {60, 60},
+       Color = Color3.fromRGB(10, 10, 10),
+       Corner = true,
+       Stroke = false,
+       StrokeColor = Color3.fromRGB(255, 0, 0)
+      })
+      
+------ Tab
+     local Tab1o = MakeTab({Name = "Script Farm"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "tổng hợp",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/TBoyRoblox727/TBoyRobloxYTB/refs/heads/main/AllScriptBF.txt"))()
